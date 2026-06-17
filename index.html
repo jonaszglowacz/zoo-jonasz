@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Egzotyczne Zoo Świata | Jonasz Głowacz</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:#0f172a;
+color:white;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#064e3b;
+padding:15px;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,0.5);
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:gold;
+}
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url('https://images.pexels.com/photos/975771/pexels-photo-975771.jpeg');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:70px;
+margin-bottom:20px;
+animation:fade 2s;
+}
+
+.hero p{
+font-size:24px;
+}
+
+section{
+padding:80px 30px;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:42px;
+color:#4ade80;
+}
+
+.animals{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1e293b;
+border-radius:15px;
+padding:20px;
+transition:.4s;
+box-shadow:0 0 15px rgba(0,0,0,.3);
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#38bdf8;
+}
+
+.card p{
+line-height:1.6;
+}
+
+.facts{
+background:#14532d;
+max-width:1000px;
+margin:auto;
+padding:30px;
+border-radius:20px;
+}
+
+.facts li{
+margin:12px 0;
+font-size:18px;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:30px;
+font-size:20px;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#zwierzeta">🐾 Zwierzęta</a></li>
+<li><a href="#ciekawostki">🌍 Ciekawostki</a></li>
+<li><a href="#autor">👤 Autor</a></li>
+</ul>
+</nav>
+
+<header>
+
+<div class="hero">
+<h1>🌴🦁 EGZOTYCZNE ZOO ŚWIATA 🦜🐍</h1>
+<p>Poznaj niezwykłe zwierzęta z całego świata 🌍</p>
+</div>
+
+</header>
+
+<section id="zwierzeta">
+
+<h2>🐾 Egzotyczne Zwierzęta</h2>
+
+<div class="animals">
+
+<div class="card">
+<h3>🐉 Smok z Komodo</h3>
+<p>Największa jaszczurka świata. Może osiągać ponad 3 metry długości.</p>
+</div>
+
+<div class="card">
+<h3>🐅 Tygrys Bengalski</h3>
+<p>Jeden z największych kotów na świecie. Każdy ma unikalny wzór pasków.</p>
+</div>
+
+<div class="card">
+<h3>🦎 Iguana Zielona</h3>
+<p>Duży gad żyjący w Ameryce Południowej. Świetnie pływa.</p>
+</div>
+
+<div class="card">
+<h3>🦊 Fenek</h3>
+<p>Najmniejszy lis świata. Żyje na pustyniach Afryki.</p>
+</div>
+
+<div class="card">
+<h3>🐦 Tukan</h3>
+<p>Słynie z ogromnego kolorowego dzioba.</p>
+</div>
+
+<div class="card">
+<h3>🦎 Kameleon</h3>
+<p>Potrafi zmieniać kolor skóry i poruszać oczami niezależnie.</p>
+</div>
+
+<div class="card">
+<h3>🐼 Panda Czerwona</h3>
+<p>Uroczy mieszkaniec Himalajów.</p>
+</div>
+
+<div class="card">
+<h3>🦎🐟 Aksolotl</h3>
+<p>Niezwykły płaz potrafiący regenerować kończyny.</p>
+</div>
+
+<div class="card">
+<h3>🐍 Anakonda</h3>
+<p>Jeden z najcięższych węży świata.</p>
+</div>
+
+<div class="card">
+<h3>🦜 Ara Hiacyntowa</h3>
+<p>Największa papuga na świecie.</p>
+</div>
+
+<div class="card">
+<h3>🦥 Leniwiec</h3>
+<p>Jedno z najwolniejszych zwierząt świata.</p>
+</div>
+
+<div class="card">
+<h3>🐒 Kapucynka</h3>
+<p>Bardzo inteligentna małpa używająca narzędzi.</p>
+</div>
+
+<div class="card">
+<h3>🐒 Lemur</h3>
+<p>Żyje głównie na Madagaskarze.</p>
+</div>
+
+<div class="card">
+<h3>🐆 Jaguar</h3>
+<p>Najsilniejszy kot obu Ameryk.</p>
+</div>
+
+<div class="card">
+<h3>🦧 Orangutan</h3>
+<p>Jeden z najinteligentniejszych naczelnych.</p>
+</div>
+
+<div class="card">
+<h3>🐍 Kobra Królewska</h3>
+<p>Najdłuższy jadowity wąż świata.</p>
+</div>
+
+<div class="card">
+<h3>🐆💨 Gepard</h3>
+<p>Najszybsze zwierzę lądowe na Ziemi.</p>
+</div>
+
+<div class="card">
+<h3>🦜 Papuga Kakadu</h3>
+<p>Słynie z inteligencji i pięknego czuba.</p>
+</div>
+
+<div class="card">
+<h3>🐍 Pyton</h3>
+<p>Ogromny wąż dusiciel żyjący w tropikach.</p>
+</div>
+
+<div class="card">
+<h3>🦝 Surykatka</h3>
+<p>Czujny mieszkaniec afrykańskich pustyń.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="ciekawostki">
+
+<h2>🌍 Niesamowite Ciekawostki</h2>
+
+<div class="facts">
+
+<ul>
+
+<li>🐉 Smok z Komodo potrafi wyczuć zdobycz z kilku kilometrów.</li>
+
+<li>🦎🐟 Aksolotl może odrastać utracone kończyny.</li>
+
+<li>🦊 Fenek ma największe uszy względem wielkości ciała spośród lisów.</li>
+
+<li>🐆💨 Gepard osiąga ponad 100 km/h.</li>
+
+<li>🦥 Leniwiec śpi nawet 20 godzin dziennie.</li>
+
+<li>🐍 Kobra Królewska może mieć ponad 5 metrów długości.</li>
+
+<li>🦧 Orangutany potrafią rozwiązywać skomplikowane problemy.</li>
+
+<li>🦜 Ary mogą żyć ponad 50 lat.</li>
+
+<li>🐼 Panda czerwona nie jest blisko spokrewniona z pandą wielką.</li>
+
+<li>🐦 Tukan ma bardzo lekki dziób mimo dużych rozmiarów.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="autor">
+
+<h2>👤 Autor Projektu</h2>
+
+<div class="facts">
+<p style="text-align:center;font-size:28px;">
+🏆 Strona wykonana przez <b>Jonasz Głowacz</b> 🏆
+</p>
+</div>
+
+</section>
+
+<footer>
+🌴🦁🦜 Dziękujemy za odwiedzenie Egzotycznego Zoo Świata 🐍🦥🦧
+</footer>
+
+</body>
+</html>
